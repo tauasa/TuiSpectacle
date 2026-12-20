@@ -2,9 +2,9 @@
 
 // Debug builds keep their own shortcuts so they never overwrite those of an installed copy of Spectacle.
 #ifdef DEBUG
-static NSString *const kApplicationSupportDirectoryName = @"Spectacle Debug";
+static NSString *const kApplicationSupportDirectoryName = @"TuiSpectacle Debug";
 #else
-static NSString *const kApplicationSupportDirectoryName = @"Spectacle";
+static NSString *const kApplicationSupportDirectoryName = @"TuiSpectacle";
 #endif
 
 @implementation SpectacleShortcutJSONStorage

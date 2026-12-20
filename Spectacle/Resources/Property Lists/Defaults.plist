@@ -8,7 +8,8 @@
 	<array>
 		<string>com.adobe.Photoshop</string>
 		<string>com.divisiblebyzero.Spectacle</string>
-		<string>com.divisiblebyzero.Spectacle.debug</string>
+		<string>org.tauasa.apps.TuiSpectacle</string>
+		<string>org.tauasa.apps.TuiSpectacle.debug</string>
 		<string>com.valvesoftware.steam</string>
 	</array>
 	<key>DisabledApplications</key>

@@ -308,7 +308,7 @@
   [statusImage setTemplate:YES];
   _statusItem.button.image = statusImage;
   _statusItem.menu = _statusItemMenu;
-  _statusItem.button.toolTip = [@"Spectacle " stringByAppendingString:SpectacleUtilities.applicationVersion];
+  _statusItem.button.toolTip = [@"TuiSpectacle " stringByAppendingString:SpectacleUtilities.applicationVersion];
 }
 
 - (void)disableStatusItem
