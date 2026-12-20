@@ -4,6 +4,8 @@ Easily organize windows without using a mouse.
 
 ## Important Note
 
+This is a fork of [Spectacle](https://github.com/eczarny/spectacle) by Eric Czarny. It builds an app named **TuiSpectacle**, with its own bundle identifier and settings, so it can be installed beside the original. The note below is from the original project.
+
 **This project is not being actively maintained.** Unfortunately, after almost a decade of on-and-off development I can no longer dedicate the time needed to be a responsible maintainer of this project. Spectacle will remain available for download but please use at your own risk. The source code will continue to be free and open to anyone, so feel free to make Spectacle your own.
 
 Thanks to all the folks that have made Spectacle the first app they install a new Mac!
@@ -89,7 +91,7 @@ Building Spectacle requires a current version of Xcode. Open the Xcode project:
 
 The first time the project is opened Xcode downloads [OCHamcrest][5] and [OCMockito][6], which are only used by the specs. After Xcode finishes loading the project press &#8984;R to run Spectacle, or &#8984;U to run the specs.
 
-Debug builds have their own bundle identifier (`com.divisiblebyzero.Spectacle.debug`) and keep their shortcuts in `~/Library/Application Support/Spectacle Debug`, so they can be used without changing the settings of an installed copy of Spectacle. Quit the installed copy first: both respond to the same keyboard shortcuts. Debug builds must also be granted access to accessibility features separately.
+The app is `TuiSpectacle.app`, with the bundle identifier `org.tauasa.apps.TuiSpectacle`, and keeps its shortcuts in `~/Library/Application Support/TuiSpectacle`. Debug builds use `org.tauasa.apps.TuiSpectacle.debug` and `TuiSpectacle Debug`, so they don't change the settings of an installed copy. Run only one copy of TuiSpectacle or Spectacle at a time: they respond to the same keyboard shortcuts. Debug builds must also be granted access to accessibility features separately.
 
 [Specta][7] (2.0.0) and [Expecta][8] (commit `fc2dd8b`) are no longer maintained, so their sources are included in the `Vendor` directory. Specta has two small changes, marked `for Spectacle`, so that current versions of Xcode report failures.
 
