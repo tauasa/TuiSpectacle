@@ -140,13 +140,15 @@ static const NSEventModifierFlags kCocoaModifierFlagsMask = (NSEventModifierFlag
   [self setNeedsDisplay:YES];
 }
 
-- (void)drawRect:(NSRect)rect
+- (void)drawRect:(NSRect)dirtyRect
 {
-  CGFloat radius = NSHeight(rect) / 2.0f;
-  [self _drawBorderInRect:rect withRadius:radius];
-  [self _drawBackgroundInRect:rect withRadius:radius];
-  [self _drawBadgeInRect:rect];
-  [self _drawLabelInRect:rect];
+  // The dirty rectangle can be larger or smaller than the recorder, so always draw the whole recorder in its bounds.
+  NSRect bounds = self.bounds;
+  CGFloat radius = NSHeight(bounds) / 2.0f;
+  [self _drawBorderInRect:bounds withRadius:radius];
+  [self _drawBackgroundInRect:bounds withRadius:radius];
+  [self _drawBadgeInRect:bounds];
+  [self _drawLabelInRect:bounds];
 }
 
 - (void)_startRecording
