@@ -1,16 +1,60 @@
-# Spectacle
+# TuiSpectacle
 
 Easily organize windows without using a mouse.
 
-## Important Note
+## A fork of Spectacle
 
-This is a fork of [Spectacle](https://github.com/eczarny/spectacle) by Eric Czarny. It builds an app named **TuiSpectacle**, with its own bundle identifier and settings, so it can be installed beside the original. The note below is from the original project.
+TuiSpectacle is a fork of [Spectacle](https://github.com/eczarny/spectacle) by Eric Czarny, who no longer maintains the original. This fork keeps it building and running on current versions of macOS. The window actions and default keyboard shortcuts are the same.
 
-**This project is not being actively maintained.** Unfortunately, after almost a decade of on-and-off development I can no longer dedicate the time needed to be a responsible maintainer of this project. Spectacle will remain available for download but please use at your own risk. The source code will continue to be free and open to anyone, so feel free to make Spectacle your own.
+What's different from the original:
 
-Thanks to all the folks that have made Spectacle the first app they install a new Mac!
+- It needs macOS 13 or later, and runs on both Apple silicon and Intel Macs.
+- It has its own name, bundle identifier and settings folder, so you can install it beside the original.
+- It doesn't check for updates. To update, build the new version and replace the app.
 
-_Spectacle users have recommended [Rectangle](https://github.com/rxhanson/Rectangle) as an open source alternative._
+TuiSpectacle isn't an official Spectacle release, and Eric Czarny doesn't support it. Please report problems with it [in this repository](https://github.com/tauasa/TuiSpectacle), not the original one.
+
+The rest of this README comes from the original, so it mostly calls the app Spectacle. Unless it names an older version, it applies to TuiSpectacle too.
+
+The original project's note says:
+
+> **This project is not being actively maintained.** Unfortunately, after almost a decade of on-and-off development I can no longer dedicate the time needed to be a responsible maintainer of this project. Spectacle will remain available for download but please use at your own risk. The source code will continue to be free and open to anyone, so feel free to make Spectacle your own.
+>
+> Thanks to all the folks that have made Spectacle the first app they install a new Mac!
+>
+> _Spectacle users have recommended [Rectangle](https://github.com/rxhanson/Rectangle) as an open source alternative._
+
+## Installing TuiSpectacle
+
+TuiSpectacle isn't on the App Store, and Apple hasn't checked (_notarized_) it. The simplest way to use it is to build it on your own Mac, because macOS doesn't block apps you build yourself.
+
+### Build it yourself
+
+With a current version of Xcode installed, run these in the folder you cloned this repository into:
+
+    $ xcodebuild -project Spectacle.xcodeproj -scheme Spectacle -configuration Release -derivedDataPath build build
+    $ ditto build/Build/Products/Release/TuiSpectacle.app /Applications/TuiSpectacle.app
+
+To replace an older copy, quit TuiSpectacle and delete it from your Applications folder before the second command.
+
+### Open a copy you downloaded
+
+macOS blocks a copy that was downloaded or sent to you, with a message that Apple can't check it for malicious software. Only continue if you trust where the copy came from. To allow it:
+
+1. Move `TuiSpectacle.app` to your Applications folder and open it. When macOS blocks it, close the message without moving the app to the Trash.
+2. Open **System Settings > Privacy & Security** and scroll down to **Security**.
+3. Next to the message about TuiSpectacle, click **Open Anyway**. The button is there for about an hour after you try to open the app.
+4. Confirm, and enter your password if macOS asks.
+
+You do this once for each copy. A Mac managed by a company or school may not allow it. Apple explains more in [Open a Mac app from an unknown developer][9].
+
+### Let it move your windows
+
+The first time TuiSpectacle opens, it asks for accessibility access, which it needs to move windows. Turn it on in **System Settings > Privacy & Security > Accessibility**.
+
+After you update or rebuild the app, macOS may treat it as a new app. If the shortcuts stop working while TuiSpectacle is still turned on in that list, remove it with the **&#8722;** button, then add it again.
+
+Quit the original Spectacle before you use TuiSpectacle. They respond to the same keyboard shortcuts.
 
 ## System requirements
 
@@ -109,3 +153,4 @@ Spectacle should be accompanied by a LICENSE file containing the license relevan
 [6]: https://github.com/jonreid/OCMockito
 [7]: https://github.com/specta/specta
 [8]: https://github.com/specta/expecta
+[9]: https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac
