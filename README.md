@@ -52,7 +52,7 @@ You do this once for each copy. A Mac managed by a company or school may not all
 
 The first time TuiSpectacle opens, it asks for accessibility access, which it needs to move windows. Turn it on in **System Settings > Privacy & Security > Accessibility**.
 
-After you update or rebuild the app, macOS may treat it as a new app. If the shortcuts stop working while TuiSpectacle is still turned on in that list, remove it with the **&#8722;** button, then add it again.
+Expect to do this again each time you update or rebuild the app. TuiSpectacle has only a local signature, so macOS ties the permission to one exact build. The shortcuts then do nothing, even though TuiSpectacle still looks turned on in the list. Turning it off and on doesn't help. Quit TuiSpectacle, remove it from the list with the **&#8722;** button, then open the app and turn it on again.
 
 Quit the original Spectacle before you use TuiSpectacle. They respond to the same keyboard shortcuts.
 
