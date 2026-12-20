@@ -101,12 +101,16 @@
   CFTypeRef sizeValue = [self valueOfAttribute:kAXSizeAttribute type:kAXValueCGSizeType];
   CGPoint position;
   CGSize size;
-  AXValueGetValue(positionValue, kAXValueCGPointType, (void *)&position);
-  AXValueGetValue(sizeValue, kAXValueCGSizeType, (void *)&size);
   if ((positionValue != NULL) && (sizeValue != NULL)) {
-    CFRelease(positionValue);
-    CFRelease(sizeValue);
+    AXValueGetValue(positionValue, kAXValueCGPointType, (void *)&position);
+    AXValueGetValue(sizeValue, kAXValueCGSizeType, (void *)&size);
     result = CGRectMake(position.x, position.y, size.width, size.height);
+  }
+  if (positionValue != NULL) {
+    CFRelease(positionValue);
+  }
+  if (sizeValue != NULL) {
+    CFRelease(sizeValue);
   }
   return result;
 }
