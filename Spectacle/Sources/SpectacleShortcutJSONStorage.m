@@ -1,5 +1,12 @@
 #import "SpectacleShortcutJSONStorage.h"
 
+// Debug builds keep their own shortcuts so they never overwrite those of an installed copy of Spectacle.
+#ifdef DEBUG
+static NSString *const kApplicationSupportDirectoryName = @"Spectacle Debug";
+#else
+static NSString *const kApplicationSupportDirectoryName = @"Spectacle";
+#endif
+
 @implementation SpectacleShortcutJSONStorage
 
 - (NSArray<SpectacleShortcut *> *)loadShortcutsWithAction:(SpectacleShortcutAction)action
@@ -64,7 +71,7 @@ static NSURL *findOrCreateSpectacleDirectory(NSError **error)
   if (!applicationSupportDirectory) {
     return nil;
   }
-  NSURL *spectacleDirectory = [applicationSupportDirectory URLByAppendingPathComponent:@"Spectacle"];
+  NSURL *spectacleDirectory = [applicationSupportDirectory URLByAppendingPathComponent:kApplicationSupportDirectoryName];
   BOOL success = [[NSFileManager defaultManager] createDirectoryAtURL:spectacleDirectory
                                           withIntermediateDirectories:YES
                                                            attributes:nil

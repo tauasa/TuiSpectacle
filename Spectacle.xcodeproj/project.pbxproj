@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 47;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -37,7 +37,6 @@
 		2D3A0511194956E100CD96E7 /* SpectacleShortcutTranslations.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D3A0507194956E100CD96E7 /* SpectacleShortcutTranslations.m */; };
 		2D3A0512194956E100CD96E7 /* SpectacleShortcutValidation.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D3A0509194956E100CD96E7 /* SpectacleShortcutValidation.m */; };
 		2D4F3ED014A27B4500C29D11 /* SpectacleScreenDetector.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D4F3ECF14A27B4500C29D11 /* SpectacleScreenDetector.m */; };
-		2D5565B1181EDB7F00EFB43A /* Security & Privacy System Preferences.scpt in Resources */ = {isa = PBXBuildFile; fileRef = 2D5565B0181EDB7F00EFB43A /* Security & Privacy System Preferences.scpt */; };
 		2D5783F11BB63BDD00695771 /* SpectacleStandardWindowMover.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D5783F01BB63BDD00695771 /* SpectacleStandardWindowMover.m */; };
 		2D58AE341D7D19AF00BFEEA2 /* SpectacleShortcutTranslationsSpec.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D58AE331D7D19AF00BFEEA2 /* SpectacleShortcutTranslationsSpec.m */; };
 		2D58AE361D7D2D5300BFEEA2 /* SpectacleShortcutSpec.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D58AE351D7D2D5300BFEEA2 /* SpectacleShortcutSpec.m */; };
@@ -45,16 +44,6 @@
 		2D5A83051CDAFDEB00EBE80A /* SpectacleShortcutJSONStorage.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D5A83041CDAFDEB00EBE80A /* SpectacleShortcutJSONStorage.m */; };
 		2D5A83091CDB020A00EBE80A /* SpectacleMigratingShortcutStorage.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D5A83081CDB020A00EBE80A /* SpectacleMigratingShortcutStorage.m */; };
 		2D5A830F1CDC475B00EBE80A /* SpectacleDefaultShortcutHelpers.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D5A830E1CDC475B00EBE80A /* SpectacleDefaultShortcutHelpers.m */; };
-		2D5CCCE915E96F740009CC43 /* dsa_public.pem in Resources */ = {isa = PBXBuildFile; fileRef = 2D5CCCE815E96F740009CC43 /* dsa_public.pem */; };
-		2D7146541CCC12A6003B8292 /* Sparkle.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 2D7146521CCC12A6003B8292 /* Sparkle.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		2D71466B1CCC1715003B8292 /* Expecta.framework in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2D7146671CCC1715003B8292 /* Expecta.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		2D71466C1CCC1715003B8292 /* OCHamcrest.framework in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2D7146681CCC1715003B8292 /* OCHamcrest.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		2D71466D1CCC1715003B8292 /* OCMockito.framework in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2D7146691CCC1715003B8292 /* OCMockito.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		2D71466E1CCC1715003B8292 /* Specta.framework in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2D71466A1CCC1715003B8292 /* Specta.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		2D71466F1CCC171F003B8292 /* Expecta.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D7146671CCC1715003B8292 /* Expecta.framework */; };
-		2D7146701CCC171F003B8292 /* OCHamcrest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D7146681CCC1715003B8292 /* OCHamcrest.framework */; };
-		2D7146711CCC171F003B8292 /* OCMockito.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D7146691CCC1715003B8292 /* OCMockito.framework */; };
-		2D7146721CCC171F003B8292 /* Specta.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D71466A1CCC1715003B8292 /* Specta.framework */; };
 		2D768E8D147ED51A00901E76 /* SpectacleAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 2D768E8C147ED51A00901E76 /* SpectacleAppDelegate.m */; };
 		2D7752101B83E94C00C022EE /* Spectacle.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2DC4E3D01AD84E5C0022ABF0 /* Spectacle.xib */; };
 		2D7752111B83E95000C022EE /* SpectaclePreferencesWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2DC4E3D21AD84E5C0022ABF0 /* SpectaclePreferencesWindow.xib */; };
@@ -77,6 +66,52 @@
 		2DC8A0171B85097900ABEBD5 /* SpectacleLoginItemHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = 2DC8A0161B85097900ABEBD5 /* SpectacleLoginItemHelper.m */; };
 		2DE03E481D7B8F5A004E80D6 /* SpectacleShortcutKeyBindingsSpec.m in Sources */ = {isa = PBXBuildFile; fileRef = 2DE03E471D7B8F5A004E80D6 /* SpectacleShortcutKeyBindingsSpec.m */; };
 		2DE03E4B1D7B98D6004E80D6 /* SpectacleShortcutKeyBindings.m in Sources */ = {isa = PBXBuildFile; fileRef = 2DE03E4A1D7B98D6004E80D6 /* SpectacleShortcutKeyBindings.m */; };
+		0454530715CE1F1C4D390406 /* OCHamcrest in Frameworks */ = {isa = PBXBuildFile; productRef = 5DF1CD28430EFB798D14C2D8 /* OCHamcrest */; };
+		7C7F677C75E01AC622F8035A /* OCMockito in Frameworks */ = {isa = PBXBuildFile; productRef = 45B25E94961E9123EA1D6E8F /* OCMockito */; };
+		EC0E22C806AD756D33115112 /* EXPBlockDefinedMatcher.m in Sources */ = {isa = PBXBuildFile; fileRef = F34B2F5E9010916ADD430E9A /* EXPBlockDefinedMatcher.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		90DB3505F3D8A1CE901AF14D /* EXPDoubleTuple.m in Sources */ = {isa = PBXBuildFile; fileRef = BD04E044DBAF4C1B97F2BC20 /* EXPDoubleTuple.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		CAAB65E744E685210D66237C /* EXPExpect.m in Sources */ = {isa = PBXBuildFile; fileRef = 9531A764EBE4260BB1037F5A /* EXPExpect.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		9797A77E8B2D4C3D19449FE5 /* EXPFloatTuple.m in Sources */ = {isa = PBXBuildFile; fileRef = 0EE41C7E9490BCCE616AD535 /* EXPFloatTuple.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		72C403B41CE9D6B7377C281F /* EXPMatcherHelpers.m in Sources */ = {isa = PBXBuildFile; fileRef = 624C4035531CE7781DD19D81 /* EXPMatcherHelpers.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		3DE1DC944C74B84DA466E4BA /* EXPMatchers+beCloseTo.m in Sources */ = {isa = PBXBuildFile; fileRef = C766A0BF51F961E452A9DB61 /* EXPMatchers+beCloseTo.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		F398DF56A33B4DC9B22D2531 /* EXPMatchers+beFalsy.m in Sources */ = {isa = PBXBuildFile; fileRef = E99A3F9AD956EFA0DC29F473 /* EXPMatchers+beFalsy.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		266B7460BFAFE3D48B05954C /* EXPMatchers+beGreaterThan.m in Sources */ = {isa = PBXBuildFile; fileRef = 0B1E0694EF141B0C7F288C43 /* EXPMatchers+beGreaterThan.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		D570E0A9DD81AD93F3C832EE /* EXPMatchers+beGreaterThanOrEqualTo.m in Sources */ = {isa = PBXBuildFile; fileRef = 1DC4B2A6D9F00D6A2C86F047 /* EXPMatchers+beGreaterThanOrEqualTo.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		8F8DA1E64D5F35EC8FE0F123 /* EXPMatchers+beIdenticalTo.m in Sources */ = {isa = PBXBuildFile; fileRef = 65BCFBCD99031AAABE3D83A8 /* EXPMatchers+beIdenticalTo.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		716893E805455BCFF4DEC130 /* EXPMatchers+beInTheRangeOf.m in Sources */ = {isa = PBXBuildFile; fileRef = 11A055B55C2D87216310CFA1 /* EXPMatchers+beInTheRangeOf.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		A938679646F0879DC544600C /* EXPMatchers+beInstanceOf.m in Sources */ = {isa = PBXBuildFile; fileRef = 343E7DEC6CBA8BA84CFD5C83 /* EXPMatchers+beInstanceOf.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		7E7082A438733DC0AD9FF104 /* EXPMatchers+beKindOf.m in Sources */ = {isa = PBXBuildFile; fileRef = 9CAE408DE977DA05EE6B8727 /* EXPMatchers+beKindOf.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		337CFCCE0C327AD7F86863F0 /* EXPMatchers+beLessThan.m in Sources */ = {isa = PBXBuildFile; fileRef = 28649E67BC392666D590A6B8 /* EXPMatchers+beLessThan.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		01B0210E291502D654E99FDA /* EXPMatchers+beLessThanOrEqualTo.m in Sources */ = {isa = PBXBuildFile; fileRef = A5ACAFB6D5BC3AF840D76ECF /* EXPMatchers+beLessThanOrEqualTo.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		76625D2BA1E0CE3358B76100 /* EXPMatchers+beNil.m in Sources */ = {isa = PBXBuildFile; fileRef = DCB2206A7FB30D28E301720D /* EXPMatchers+beNil.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		570CD515CFD09BA038EFDF96 /* EXPMatchers+beSubclassOf.m in Sources */ = {isa = PBXBuildFile; fileRef = D69D448953CA697AC2A8F33B /* EXPMatchers+beSubclassOf.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		B84ED07246F83F9BDFBBA45F /* EXPMatchers+beSupersetOf.m in Sources */ = {isa = PBXBuildFile; fileRef = 3BE93D3F8CC37EC510F5411B /* EXPMatchers+beSupersetOf.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		A534CB87A47062F0D447EB2F /* EXPMatchers+beTruthy.m in Sources */ = {isa = PBXBuildFile; fileRef = 56C81DD516EC1422CA3096FB /* EXPMatchers+beTruthy.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		CDF3382C3202036E0F84F8FF /* EXPMatchers+beginWith.m in Sources */ = {isa = PBXBuildFile; fileRef = 90F3584B4E7CF41C66ECF036 /* EXPMatchers+beginWith.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		17AE4E190AD3720F9BF2163D /* EXPMatchers+conformTo.m in Sources */ = {isa = PBXBuildFile; fileRef = C157E3544E350FDF9C431B08 /* EXPMatchers+conformTo.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		6C2AF0FFA02F80A9B06305DC /* EXPMatchers+contain.m in Sources */ = {isa = PBXBuildFile; fileRef = 04ADC8A59D465451D4F0A0CF /* EXPMatchers+contain.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		766F667260652EE33E9C12D5 /* EXPMatchers+endWith.m in Sources */ = {isa = PBXBuildFile; fileRef = DD8D2023C4FA7C8CB3E40E10 /* EXPMatchers+endWith.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		CD92BA020BB4176790B7AF8B /* EXPMatchers+equal.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FF8F052F778522AFB16C40C /* EXPMatchers+equal.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		9D18037D24A48BC64B4C754F /* EXPMatchers+haveCountOf.m in Sources */ = {isa = PBXBuildFile; fileRef = DEA60A098747AA5900CB0AC8 /* EXPMatchers+haveCountOf.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		01805D492DA7B5401A5F333A /* EXPMatchers+match.m in Sources */ = {isa = PBXBuildFile; fileRef = 4AE5F4AE3A7CA9F67C452C22 /* EXPMatchers+match.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		9B11DE56240253D98EDCBC5A /* EXPMatchers+postNotification.m in Sources */ = {isa = PBXBuildFile; fileRef = A9723C61C3544D44D70E93D1 /* EXPMatchers+postNotification.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		9835470805836B379E6C8856 /* EXPMatchers+raise.m in Sources */ = {isa = PBXBuildFile; fileRef = F26334FEE183C1F459D0AAF6 /* EXPMatchers+raise.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		6612939AF1688570A2A06C78 /* EXPMatchers+raiseWithReason.m in Sources */ = {isa = PBXBuildFile; fileRef = F1464B81AEEE0B7D29CB3DE4 /* EXPMatchers+raiseWithReason.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		96B722D64E218C8CE7B463D8 /* EXPMatchers+respondTo.m in Sources */ = {isa = PBXBuildFile; fileRef = EDB8CDFD77F9CE5D8C488476 /* EXPMatchers+respondTo.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		70E51B116AD46C193C72EDCB /* EXPUnsupportedObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B64C96D7473B0AC5BC6D819 /* EXPUnsupportedObject.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		2802060EA28C0198166333B0 /* ExpectaObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 367E427B058E77B7CDC764A7 /* ExpectaObject.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		8007955BE5BE1FE9EE06A032 /* ExpectaSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A86944EC2134D22F5B6AE3A /* ExpectaSupport.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		9D6124F034C6396758B63161 /* NSValue+Expecta.m in Sources */ = {isa = PBXBuildFile; fileRef = 7F230A471DC5FDBFB6126F06 /* NSValue+Expecta.m */; settings = {COMPILER_FLAGS = "-w -fno-objc-arc"; }; };
+		197488F388B00096DB047F7B /* SPTCallSite.m in Sources */ = {isa = PBXBuildFile; fileRef = 3CB2420907BE4D365EF2B438 /* SPTCallSite.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		B9BF36FF30C19F182A6B4D6A /* SPTCompiledExample.m in Sources */ = {isa = PBXBuildFile; fileRef = 81E2CE688F18C9CC7AD3530D /* SPTCompiledExample.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		42379197C9DA292ED399313B /* SPTExample.m in Sources */ = {isa = PBXBuildFile; fileRef = 9385DE00A1E059EE2340A65C /* SPTExample.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		715A6700A77D9D93E268F86D /* SPTExampleGroup.m in Sources */ = {isa = PBXBuildFile; fileRef = B5B8615FA09117DB62089BCA /* SPTExampleGroup.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		69406156C2D63EA9C2D6229A /* SPTSharedExampleGroups.m in Sources */ = {isa = PBXBuildFile; fileRef = 746B23E0BC4A648E8D2565D3 /* SPTSharedExampleGroups.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		0B5763C02B3401ECD7617208 /* SPTSpec.m in Sources */ = {isa = PBXBuildFile; fileRef = 3DE132C4036A2A84CB83EED3 /* SPTSpec.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		A355FD4990F8DA6F402139FE /* SPTTestSuite.m in Sources */ = {isa = PBXBuildFile; fileRef = 2AD1E91AEA711B160048CC2C /* SPTTestSuite.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		533E3B89EC2DBDBDB729AD62 /* SpectaDSL.m in Sources */ = {isa = PBXBuildFile; fileRef = 9EAF1DBDF4710BC97ED5D606 /* SpectaDSL.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		51694D9D2FE8CA1D1A2E643A /* SpectaUtility.m in Sources */ = {isa = PBXBuildFile; fileRef = 055D4B209D41C3DC2267868A /* SpectaUtility.m */; settings = {COMPILER_FLAGS = "-w"; }; };
+		3D0676D4084282CEB6845651 /* XCTestCase+Specta.m in Sources */ = {isa = PBXBuildFile; fileRef = 73204C6391C42DF287F92ECE /* XCTestCase+Specta.m */; settings = {COMPILER_FLAGS = "-w"; }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -88,33 +123,6 @@
 			remoteInfo = Spectacle;
 		};
 /* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		2D7146551CCC12A6003B8292 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				2D7146541CCC12A6003B8292 /* Sparkle.framework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		2D7146661CCC16FD003B8292 /* CopyFiles */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				2D71466B1CCC1715003B8292 /* Expecta.framework in CopyFiles */,
-				2D71466C1CCC1715003B8292 /* OCHamcrest.framework in CopyFiles */,
-				2D71466D1CCC1715003B8292 /* OCMockito.framework in CopyFiles */,
-				2D71466E1CCC1715003B8292 /* Specta.framework in CopyFiles */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		0706C0431191092B0068F04B /* Defaults.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Defaults.plist; path = "Spectacle/Resources/Property Lists/Defaults.plist"; sourceTree = "<group>"; };
@@ -183,7 +191,6 @@
 		2D3A050A194956E100CD96E7 /* SpectacleShortcutValidator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SpectacleShortcutValidator.h; path = Spectacle/Sources/SpectacleShortcutValidator.h; sourceTree = "<group>"; };
 		2D4F3ECE14A27B4500C29D11 /* SpectacleScreenDetector.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SpectacleScreenDetector.h; path = Spectacle/Sources/SpectacleScreenDetector.h; sourceTree = "<group>"; };
 		2D4F3ECF14A27B4500C29D11 /* SpectacleScreenDetector.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = SpectacleScreenDetector.m; path = Spectacle/Sources/SpectacleScreenDetector.m; sourceTree = "<group>"; };
-		2D5565B0181EDB7F00EFB43A /* Security & Privacy System Preferences.scpt */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Security & Privacy System Preferences.scpt"; path = "Spectacle/Resources/Scripts/Security & Privacy System Preferences.scpt"; sourceTree = "<group>"; };
 		2D5783EF1BB63BDD00695771 /* SpectacleStandardWindowMover.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SpectacleStandardWindowMover.h; path = Spectacle/Sources/SpectacleStandardWindowMover.h; sourceTree = "<group>"; };
 		2D5783F01BB63BDD00695771 /* SpectacleStandardWindowMover.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = SpectacleStandardWindowMover.m; path = Spectacle/Sources/SpectacleStandardWindowMover.m; sourceTree = "<group>"; };
 		2D58AE331D7D19AF00BFEEA2 /* SpectacleShortcutTranslationsSpec.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = SpectacleShortcutTranslationsSpec.m; path = Sources/SpectacleShortcutTranslationsSpec.m; sourceTree = "<group>"; };
@@ -196,12 +203,6 @@
 		2D5A830C1CDC363B00EBE80A /* SpectacleShortcutStorageMigrationDestination.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SpectacleShortcutStorageMigrationDestination.h; path = Spectacle/Sources/SpectacleShortcutStorageMigrationDestination.h; sourceTree = "<group>"; };
 		2D5A830D1CDC475B00EBE80A /* SpectacleDefaultShortcutHelpers.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SpectacleDefaultShortcutHelpers.h; path = Spectacle/Sources/SpectacleDefaultShortcutHelpers.h; sourceTree = "<group>"; };
 		2D5A830E1CDC475B00EBE80A /* SpectacleDefaultShortcutHelpers.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; name = SpectacleDefaultShortcutHelpers.m; path = Spectacle/Sources/SpectacleDefaultShortcutHelpers.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
-		2D5CCCE815E96F740009CC43 /* dsa_public.pem */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = dsa_public.pem; path = Spectacle/Resources/Certificates/dsa_public.pem; sourceTree = "<group>"; };
-		2D7146521CCC12A6003B8292 /* Sparkle.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Sparkle.framework; path = Carthage/Build/Mac/Sparkle.framework; sourceTree = "<group>"; };
-		2D7146671CCC1715003B8292 /* Expecta.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Expecta.framework; path = ../Carthage/Build/Mac/Expecta.framework; sourceTree = "<group>"; };
-		2D7146681CCC1715003B8292 /* OCHamcrest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OCHamcrest.framework; path = ../Carthage/Build/Mac/OCHamcrest.framework; sourceTree = "<group>"; };
-		2D7146691CCC1715003B8292 /* OCMockito.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OCMockito.framework; path = ../Carthage/Build/Mac/OCMockito.framework; sourceTree = "<group>"; };
-		2D71466A1CCC1715003B8292 /* Specta.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Specta.framework; path = ../Carthage/Build/Mac/Specta.framework; sourceTree = "<group>"; };
 		2D768E8B147ED51A00901E76 /* SpectacleAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; lineEnding = 0; name = SpectacleAppDelegate.h; path = Spectacle/Sources/SpectacleAppDelegate.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
 		2D768E8C147ED51A00901E76 /* SpectacleAppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; name = SpectacleAppDelegate.m; path = Spectacle/Sources/SpectacleAppDelegate.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
 		2D7C11471B86C63A00B81E11 /* SpectacleShortcutStorage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SpectacleShortcutStorage.h; path = Spectacle/Sources/SpectacleShortcutStorage.h; sourceTree = "<group>"; };
@@ -248,6 +249,106 @@
 		574F6A1C1C57BE40001A5679 /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; name = pt; path = Spectacle/Resources/Localizations/pt.lproj/Credits.rtf; sourceTree = "<group>"; };
 		574F6A1D1C57BE40001A5679 /* pt */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = pt; path = Spectacle/Resources/Localizations/pt.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		574F6A1E1C57BE40001A5679 /* pt */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = pt; path = Spectacle/Resources/Localizations/pt.lproj/Localizable.strings; sourceTree = "<group>"; };
+		CAF3FE925008FA3EDF8C2A31 /* EXPBlockDefinedMatcher.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPBlockDefinedMatcher.h; sourceTree = "<group>"; };
+		F34B2F5E9010916ADD430E9A /* EXPBlockDefinedMatcher.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = EXPBlockDefinedMatcher.m; sourceTree = "<group>"; };
+		958EC6F6EDF04034143FBE26 /* EXPDefines.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPDefines.h; sourceTree = "<group>"; };
+		14EB7BF7E7D79B61BCD32618 /* EXPDoubleTuple.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPDoubleTuple.h; sourceTree = "<group>"; };
+		BD04E044DBAF4C1B97F2BC20 /* EXPDoubleTuple.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = EXPDoubleTuple.m; sourceTree = "<group>"; };
+		AAE25CCBBF241830B8B042C0 /* EXPExpect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPExpect.h; sourceTree = "<group>"; };
+		9531A764EBE4260BB1037F5A /* EXPExpect.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = EXPExpect.m; sourceTree = "<group>"; };
+		BAB63ACF9F21D500BB0A2566 /* EXPFloatTuple.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPFloatTuple.h; sourceTree = "<group>"; };
+		0EE41C7E9490BCCE616AD535 /* EXPFloatTuple.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = EXPFloatTuple.m; sourceTree = "<group>"; };
+		06A3E7A4F4B0449CA6DA53DB /* EXPMatcher.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPMatcher.h; sourceTree = "<group>"; };
+		3EA901C342D470E2BF542582 /* EXPMatcherHelpers.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPMatcherHelpers.h; sourceTree = "<group>"; };
+		624C4035531CE7781DD19D81 /* EXPMatcherHelpers.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = EXPMatcherHelpers.m; sourceTree = "<group>"; };
+		7E996727D2ABEE607726F9D3 /* EXPMatchers+beCloseTo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beCloseTo.h"; sourceTree = "<group>"; };
+		C766A0BF51F961E452A9DB61 /* EXPMatchers+beCloseTo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beCloseTo.m"; sourceTree = "<group>"; };
+		2DB6DDFE1625EDE57252947D /* EXPMatchers+beFalsy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beFalsy.h"; sourceTree = "<group>"; };
+		E99A3F9AD956EFA0DC29F473 /* EXPMatchers+beFalsy.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beFalsy.m"; sourceTree = "<group>"; };
+		8ECB98DD1DB0CB2D3A17215C /* EXPMatchers+beGreaterThan.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beGreaterThan.h"; sourceTree = "<group>"; };
+		0B1E0694EF141B0C7F288C43 /* EXPMatchers+beGreaterThan.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beGreaterThan.m"; sourceTree = "<group>"; };
+		A4142388671618027F04105A /* EXPMatchers+beGreaterThanOrEqualTo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beGreaterThanOrEqualTo.h"; sourceTree = "<group>"; };
+		1DC4B2A6D9F00D6A2C86F047 /* EXPMatchers+beGreaterThanOrEqualTo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beGreaterThanOrEqualTo.m"; sourceTree = "<group>"; };
+		B9A919DFC4F6898CB104A9F4 /* EXPMatchers+beIdenticalTo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beIdenticalTo.h"; sourceTree = "<group>"; };
+		65BCFBCD99031AAABE3D83A8 /* EXPMatchers+beIdenticalTo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beIdenticalTo.m"; sourceTree = "<group>"; };
+		215CCFF4FF04D016069EBD7E /* EXPMatchers+beInTheRangeOf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beInTheRangeOf.h"; sourceTree = "<group>"; };
+		11A055B55C2D87216310CFA1 /* EXPMatchers+beInTheRangeOf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beInTheRangeOf.m"; sourceTree = "<group>"; };
+		E353C09A19626A7532371D3A /* EXPMatchers+beInstanceOf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beInstanceOf.h"; sourceTree = "<group>"; };
+		343E7DEC6CBA8BA84CFD5C83 /* EXPMatchers+beInstanceOf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beInstanceOf.m"; sourceTree = "<group>"; };
+		34F524BCE6141937272943E7 /* EXPMatchers+beKindOf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beKindOf.h"; sourceTree = "<group>"; };
+		9CAE408DE977DA05EE6B8727 /* EXPMatchers+beKindOf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beKindOf.m"; sourceTree = "<group>"; };
+		EB939DD21F5BEB7FEF2DCC57 /* EXPMatchers+beLessThan.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beLessThan.h"; sourceTree = "<group>"; };
+		28649E67BC392666D590A6B8 /* EXPMatchers+beLessThan.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beLessThan.m"; sourceTree = "<group>"; };
+		EFC7EF7FCAC364D2C1F52D17 /* EXPMatchers+beLessThanOrEqualTo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beLessThanOrEqualTo.h"; sourceTree = "<group>"; };
+		A5ACAFB6D5BC3AF840D76ECF /* EXPMatchers+beLessThanOrEqualTo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beLessThanOrEqualTo.m"; sourceTree = "<group>"; };
+		4625333CA3F80E414C80D486 /* EXPMatchers+beNil.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beNil.h"; sourceTree = "<group>"; };
+		DCB2206A7FB30D28E301720D /* EXPMatchers+beNil.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beNil.m"; sourceTree = "<group>"; };
+		5E01A9B12D702696C5329809 /* EXPMatchers+beSubclassOf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beSubclassOf.h"; sourceTree = "<group>"; };
+		D69D448953CA697AC2A8F33B /* EXPMatchers+beSubclassOf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beSubclassOf.m"; sourceTree = "<group>"; };
+		5CF10BD27D68B4D55EC36A54 /* EXPMatchers+beSupersetOf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beSupersetOf.h"; sourceTree = "<group>"; };
+		3BE93D3F8CC37EC510F5411B /* EXPMatchers+beSupersetOf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beSupersetOf.m"; sourceTree = "<group>"; };
+		188A35B55568ACF6081DB4DE /* EXPMatchers+beTruthy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beTruthy.h"; sourceTree = "<group>"; };
+		56C81DD516EC1422CA3096FB /* EXPMatchers+beTruthy.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beTruthy.m"; sourceTree = "<group>"; };
+		04B1F19B14C120290F9173EF /* EXPMatchers+beginWith.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+beginWith.h"; sourceTree = "<group>"; };
+		90F3584B4E7CF41C66ECF036 /* EXPMatchers+beginWith.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+beginWith.m"; sourceTree = "<group>"; };
+		A43BC28106AE4184CA2996E9 /* EXPMatchers+conformTo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+conformTo.h"; sourceTree = "<group>"; };
+		C157E3544E350FDF9C431B08 /* EXPMatchers+conformTo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+conformTo.m"; sourceTree = "<group>"; };
+		E165C797D23B7DF50D43A841 /* EXPMatchers+contain.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+contain.h"; sourceTree = "<group>"; };
+		04ADC8A59D465451D4F0A0CF /* EXPMatchers+contain.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+contain.m"; sourceTree = "<group>"; };
+		AA1312CAA8542780F7258358 /* EXPMatchers+endWith.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+endWith.h"; sourceTree = "<group>"; };
+		DD8D2023C4FA7C8CB3E40E10 /* EXPMatchers+endWith.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+endWith.m"; sourceTree = "<group>"; };
+		E01F7B179CFE1EA0C330368E /* EXPMatchers+equal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+equal.h"; sourceTree = "<group>"; };
+		2FF8F052F778522AFB16C40C /* EXPMatchers+equal.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+equal.m"; sourceTree = "<group>"; };
+		4A706D506F03021D14B0C23C /* EXPMatchers+haveCountOf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+haveCountOf.h"; sourceTree = "<group>"; };
+		DEA60A098747AA5900CB0AC8 /* EXPMatchers+haveCountOf.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+haveCountOf.m"; sourceTree = "<group>"; };
+		F05C23267E21DE1696CAD838 /* EXPMatchers+match.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+match.h"; sourceTree = "<group>"; };
+		4AE5F4AE3A7CA9F67C452C22 /* EXPMatchers+match.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+match.m"; sourceTree = "<group>"; };
+		B3FEA9C0ACF595746F990282 /* EXPMatchers+postNotification.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+postNotification.h"; sourceTree = "<group>"; };
+		A9723C61C3544D44D70E93D1 /* EXPMatchers+postNotification.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+postNotification.m"; sourceTree = "<group>"; };
+		C88244591026017ED10FB80B /* EXPMatchers+raise.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+raise.h"; sourceTree = "<group>"; };
+		F26334FEE183C1F459D0AAF6 /* EXPMatchers+raise.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+raise.m"; sourceTree = "<group>"; };
+		A35EE8207D252B661C1981DE /* EXPMatchers+raiseWithReason.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+raiseWithReason.h"; sourceTree = "<group>"; };
+		F1464B81AEEE0B7D29CB3DE4 /* EXPMatchers+raiseWithReason.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+raiseWithReason.m"; sourceTree = "<group>"; };
+		0AD9D24F7A6CA369CB3E9C95 /* EXPMatchers+respondTo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "EXPMatchers+respondTo.h"; sourceTree = "<group>"; };
+		EDB8CDFD77F9CE5D8C488476 /* EXPMatchers+respondTo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "EXPMatchers+respondTo.m"; sourceTree = "<group>"; };
+		80CBAF8EE73019BD594A14D1 /* EXPMatchers.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPMatchers.h; sourceTree = "<group>"; };
+		89F113A8294CCB12E4A7FEE9 /* EXPUnsupportedObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EXPUnsupportedObject.h; sourceTree = "<group>"; };
+		1B64C96D7473B0AC5BC6D819 /* EXPUnsupportedObject.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = EXPUnsupportedObject.m; sourceTree = "<group>"; };
+		E7D19DD5BA44584BB2848D74 /* Expecta.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Expecta.h; sourceTree = "<group>"; };
+		4BC1F94969AD64F24D836544 /* ExpectaObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ExpectaObject.h; sourceTree = "<group>"; };
+		367E427B058E77B7CDC764A7 /* ExpectaObject.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ExpectaObject.m; sourceTree = "<group>"; };
+		DAB332CA3424A47D6493A254 /* ExpectaSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ExpectaSupport.h; sourceTree = "<group>"; };
+		6A86944EC2134D22F5B6AE3A /* ExpectaSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ExpectaSupport.m; sourceTree = "<group>"; };
+		C7B5ADA205C6D7EE6EB54067 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		B7FBAFACDF9FDD65FD3A1D04 /* NSObject+Expecta.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSObject+Expecta.h"; sourceTree = "<group>"; };
+		94ED953E3675F0A0D2D08F4C /* NSValue+Expecta.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSValue+Expecta.h"; sourceTree = "<group>"; };
+		7F230A471DC5FDBFB6126F06 /* NSValue+Expecta.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NSValue+Expecta.m"; sourceTree = "<group>"; };
+		2FD8DF87D3EC6DFA998A9181 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		8E9D3343FCF7D57B6420A74A /* SPTCallSite.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTCallSite.h; sourceTree = "<group>"; };
+		3CB2420907BE4D365EF2B438 /* SPTCallSite.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SPTCallSite.m; sourceTree = "<group>"; };
+		C21D7A7F54186FA7810261D2 /* SPTCompiledExample.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTCompiledExample.h; sourceTree = "<group>"; };
+		81E2CE688F18C9CC7AD3530D /* SPTCompiledExample.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SPTCompiledExample.m; sourceTree = "<group>"; };
+		69FD6C26A75D750F85AF3C83 /* SPTExample.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTExample.h; sourceTree = "<group>"; };
+		9385DE00A1E059EE2340A65C /* SPTExample.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SPTExample.m; sourceTree = "<group>"; };
+		12FDF13A0A0EE30137316581 /* SPTExampleGroup.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTExampleGroup.h; sourceTree = "<group>"; };
+		B5B8615FA09117DB62089BCA /* SPTExampleGroup.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SPTExampleGroup.m; sourceTree = "<group>"; };
+		D047F4B7BCD5C53692B99D22 /* SPTExcludeGlobalBeforeAfterEach.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTExcludeGlobalBeforeAfterEach.h; sourceTree = "<group>"; };
+		FCD1A727CFA5838CB79B4AA4 /* SPTGlobalBeforeAfterEach.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTGlobalBeforeAfterEach.h; sourceTree = "<group>"; };
+		D0A2C32CDF5FC041BB8F256D /* SPTSharedExampleGroups.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTSharedExampleGroups.h; sourceTree = "<group>"; };
+		746B23E0BC4A648E8D2565D3 /* SPTSharedExampleGroups.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SPTSharedExampleGroups.m; sourceTree = "<group>"; };
+		7F52EB1F1F472C50E518B1F4 /* SPTSpec.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTSpec.h; sourceTree = "<group>"; };
+		3DE132C4036A2A84CB83EED3 /* SPTSpec.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SPTSpec.m; sourceTree = "<group>"; };
+		D758A414F30BD7870E78705D /* SPTTestSuite.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SPTTestSuite.h; sourceTree = "<group>"; };
+		2AD1E91AEA711B160048CC2C /* SPTTestSuite.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SPTTestSuite.m; sourceTree = "<group>"; };
+		A0BA834DA93FF119131A6DA5 /* Specta.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Specta.h; sourceTree = "<group>"; };
+		60999EC00875F17498043C8F /* SpectaDSL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SpectaDSL.h; sourceTree = "<group>"; };
+		9EAF1DBDF4710BC97ED5D606 /* SpectaDSL.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SpectaDSL.m; sourceTree = "<group>"; };
+		D9D3AB0DD6E1F49E9FC5D473 /* SpectaTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SpectaTypes.h; sourceTree = "<group>"; };
+		8CC106B66BF54F0C7E73DEC9 /* SpectaUtility.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SpectaUtility.h; sourceTree = "<group>"; };
+		055D4B209D41C3DC2267868A /* SpectaUtility.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SpectaUtility.m; sourceTree = "<group>"; };
+		3F70F6A900485138CC63A644 /* XCTest+Private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "XCTest+Private.h"; sourceTree = "<group>"; };
+		5285AD13937CDF0FE0D287AA /* XCTestCase+Specta.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "XCTestCase+Specta.h"; sourceTree = "<group>"; };
+		73204C6391C42DF287F92ECE /* XCTestCase+Specta.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "XCTestCase+Specta.m"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -262,10 +363,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2D71466F1CCC171F003B8292 /* Expecta.framework in Frameworks */,
-				2D7146701CCC171F003B8292 /* OCHamcrest.framework in Frameworks */,
-				2D7146711CCC171F003B8292 /* OCMockito.framework in Frameworks */,
-				2D7146721CCC171F003B8292 /* Specta.framework in Frameworks */,
+				0454530715CE1F1C4D390406 /* OCHamcrest in Frameworks */,
+				7C7F677C75E01AC622F8035A /* OCMockito in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -305,25 +404,16 @@
 			children = (
 				2D89B5731B8133E900F9FC1C /* Spectacle */,
 				2DA5B7C719F8BA79007EDE8E /* SpectacleSpecs */,
+				D18A6C2A9884A826626586C4 /* Vendor */,
 				19C28FB8FE9D52D311CA2CBB /* Products */,
 			);
 			name = Spectacle;
 			sourceTree = "<group>";
 		};
-		089C1671FE841209C02AAC07 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				2D7146521CCC12A6003B8292 /* Sparkle.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		089C167CFE841241C02AAC07 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				2D5CCCE715E96F4F0009CC43 /* Certificates */,
 				0747DAEB1183AAE700F75DD2 /* Property Lists */,
-				2DB2DC22181ECFCF0008A192 /* Scripts */,
 				2DC4E3CA1AD84E5C0022ABF0 /* Credits.rtf */,
 				2DA23EFB1B7D736100C9E8EF /* Images.xcassets */,
 				2DC4E3CC1AD84E5C0022ABF0 /* InfoPlist.strings */,
@@ -356,25 +446,6 @@
 				2DA5B7C619F8BA79007EDE8E /* SpectacleSpecs.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		2D5CCCE715E96F4F0009CC43 /* Certificates */ = {
-			isa = PBXGroup;
-			children = (
-				2D5CCCE815E96F740009CC43 /* dsa_public.pem */,
-			);
-			name = Certificates;
-			sourceTree = "<group>";
-		};
-		2D7146611CCC1381003B8292 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				2D7146671CCC1715003B8292 /* Expecta.framework */,
-				2D7146681CCC1715003B8292 /* OCHamcrest.framework */,
-				2D7146691CCC1715003B8292 /* OCMockito.framework */,
-				2D71466A1CCC1715003B8292 /* Specta.framework */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		2D7C11441B86829300B81E11 /* Sources */ = {
@@ -441,7 +512,6 @@
 				089C167CFE841241C02AAC07 /* Resources */,
 				08FB77AFFE84173DC02AAC07 /* Sources */,
 				32DBCFA10370C40200C91783 /* Supporting Files */,
-				089C1671FE841209C02AAC07 /* Frameworks */,
 			);
 			name = Spectacle;
 			sourceTree = "<group>";
@@ -459,7 +529,6 @@
 			children = (
 				2D7C11441B86829300B81E11 /* Sources */,
 				2D89B5741B81340B00F9FC1C /* Supporting Files */,
-				2D7146611CCC1381003B8292 /* Frameworks */,
 			);
 			path = SpectacleSpecs;
 			sourceTree = "<group>";
@@ -487,14 +556,6 @@
 				2DAC59E81BB234F500C660ED /* SpectacleWindowMover.h */,
 			);
 			name = "Window Movers";
-			sourceTree = "<group>";
-		};
-		2DB2DC22181ECFCF0008A192 /* Scripts */ = {
-			isa = PBXGroup;
-			children = (
-				2D5565B0181EDB7F00EFB43A /* Security & Privacy System Preferences.scpt */,
-			);
-			name = Scripts;
 			sourceTree = "<group>";
 		};
 		2DC8A0111B84E17400ABEBD5 /* Shortcut Management */ = {
@@ -569,6 +630,129 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
+		C4A826F9E00D3A2343C62EFC /* Expecta */ = {
+			isa = PBXGroup;
+			children = (
+				CAF3FE925008FA3EDF8C2A31 /* EXPBlockDefinedMatcher.h */,
+				F34B2F5E9010916ADD430E9A /* EXPBlockDefinedMatcher.m */,
+				958EC6F6EDF04034143FBE26 /* EXPDefines.h */,
+				14EB7BF7E7D79B61BCD32618 /* EXPDoubleTuple.h */,
+				BD04E044DBAF4C1B97F2BC20 /* EXPDoubleTuple.m */,
+				AAE25CCBBF241830B8B042C0 /* EXPExpect.h */,
+				9531A764EBE4260BB1037F5A /* EXPExpect.m */,
+				BAB63ACF9F21D500BB0A2566 /* EXPFloatTuple.h */,
+				0EE41C7E9490BCCE616AD535 /* EXPFloatTuple.m */,
+				06A3E7A4F4B0449CA6DA53DB /* EXPMatcher.h */,
+				3EA901C342D470E2BF542582 /* EXPMatcherHelpers.h */,
+				624C4035531CE7781DD19D81 /* EXPMatcherHelpers.m */,
+				7E996727D2ABEE607726F9D3 /* EXPMatchers+beCloseTo.h */,
+				C766A0BF51F961E452A9DB61 /* EXPMatchers+beCloseTo.m */,
+				2DB6DDFE1625EDE57252947D /* EXPMatchers+beFalsy.h */,
+				E99A3F9AD956EFA0DC29F473 /* EXPMatchers+beFalsy.m */,
+				8ECB98DD1DB0CB2D3A17215C /* EXPMatchers+beGreaterThan.h */,
+				0B1E0694EF141B0C7F288C43 /* EXPMatchers+beGreaterThan.m */,
+				A4142388671618027F04105A /* EXPMatchers+beGreaterThanOrEqualTo.h */,
+				1DC4B2A6D9F00D6A2C86F047 /* EXPMatchers+beGreaterThanOrEqualTo.m */,
+				B9A919DFC4F6898CB104A9F4 /* EXPMatchers+beIdenticalTo.h */,
+				65BCFBCD99031AAABE3D83A8 /* EXPMatchers+beIdenticalTo.m */,
+				215CCFF4FF04D016069EBD7E /* EXPMatchers+beInTheRangeOf.h */,
+				11A055B55C2D87216310CFA1 /* EXPMatchers+beInTheRangeOf.m */,
+				E353C09A19626A7532371D3A /* EXPMatchers+beInstanceOf.h */,
+				343E7DEC6CBA8BA84CFD5C83 /* EXPMatchers+beInstanceOf.m */,
+				34F524BCE6141937272943E7 /* EXPMatchers+beKindOf.h */,
+				9CAE408DE977DA05EE6B8727 /* EXPMatchers+beKindOf.m */,
+				EB939DD21F5BEB7FEF2DCC57 /* EXPMatchers+beLessThan.h */,
+				28649E67BC392666D590A6B8 /* EXPMatchers+beLessThan.m */,
+				EFC7EF7FCAC364D2C1F52D17 /* EXPMatchers+beLessThanOrEqualTo.h */,
+				A5ACAFB6D5BC3AF840D76ECF /* EXPMatchers+beLessThanOrEqualTo.m */,
+				4625333CA3F80E414C80D486 /* EXPMatchers+beNil.h */,
+				DCB2206A7FB30D28E301720D /* EXPMatchers+beNil.m */,
+				5E01A9B12D702696C5329809 /* EXPMatchers+beSubclassOf.h */,
+				D69D448953CA697AC2A8F33B /* EXPMatchers+beSubclassOf.m */,
+				5CF10BD27D68B4D55EC36A54 /* EXPMatchers+beSupersetOf.h */,
+				3BE93D3F8CC37EC510F5411B /* EXPMatchers+beSupersetOf.m */,
+				188A35B55568ACF6081DB4DE /* EXPMatchers+beTruthy.h */,
+				56C81DD516EC1422CA3096FB /* EXPMatchers+beTruthy.m */,
+				04B1F19B14C120290F9173EF /* EXPMatchers+beginWith.h */,
+				90F3584B4E7CF41C66ECF036 /* EXPMatchers+beginWith.m */,
+				A43BC28106AE4184CA2996E9 /* EXPMatchers+conformTo.h */,
+				C157E3544E350FDF9C431B08 /* EXPMatchers+conformTo.m */,
+				E165C797D23B7DF50D43A841 /* EXPMatchers+contain.h */,
+				04ADC8A59D465451D4F0A0CF /* EXPMatchers+contain.m */,
+				AA1312CAA8542780F7258358 /* EXPMatchers+endWith.h */,
+				DD8D2023C4FA7C8CB3E40E10 /* EXPMatchers+endWith.m */,
+				E01F7B179CFE1EA0C330368E /* EXPMatchers+equal.h */,
+				2FF8F052F778522AFB16C40C /* EXPMatchers+equal.m */,
+				4A706D506F03021D14B0C23C /* EXPMatchers+haveCountOf.h */,
+				DEA60A098747AA5900CB0AC8 /* EXPMatchers+haveCountOf.m */,
+				F05C23267E21DE1696CAD838 /* EXPMatchers+match.h */,
+				4AE5F4AE3A7CA9F67C452C22 /* EXPMatchers+match.m */,
+				B3FEA9C0ACF595746F990282 /* EXPMatchers+postNotification.h */,
+				A9723C61C3544D44D70E93D1 /* EXPMatchers+postNotification.m */,
+				C88244591026017ED10FB80B /* EXPMatchers+raise.h */,
+				F26334FEE183C1F459D0AAF6 /* EXPMatchers+raise.m */,
+				A35EE8207D252B661C1981DE /* EXPMatchers+raiseWithReason.h */,
+				F1464B81AEEE0B7D29CB3DE4 /* EXPMatchers+raiseWithReason.m */,
+				0AD9D24F7A6CA369CB3E9C95 /* EXPMatchers+respondTo.h */,
+				EDB8CDFD77F9CE5D8C488476 /* EXPMatchers+respondTo.m */,
+				80CBAF8EE73019BD594A14D1 /* EXPMatchers.h */,
+				89F113A8294CCB12E4A7FEE9 /* EXPUnsupportedObject.h */,
+				1B64C96D7473B0AC5BC6D819 /* EXPUnsupportedObject.m */,
+				E7D19DD5BA44584BB2848D74 /* Expecta.h */,
+				4BC1F94969AD64F24D836544 /* ExpectaObject.h */,
+				367E427B058E77B7CDC764A7 /* ExpectaObject.m */,
+				DAB332CA3424A47D6493A254 /* ExpectaSupport.h */,
+				6A86944EC2134D22F5B6AE3A /* ExpectaSupport.m */,
+				C7B5ADA205C6D7EE6EB54067 /* LICENSE */,
+				B7FBAFACDF9FDD65FD3A1D04 /* NSObject+Expecta.h */,
+				94ED953E3675F0A0D2D08F4C /* NSValue+Expecta.h */,
+				7F230A471DC5FDBFB6126F06 /* NSValue+Expecta.m */,
+			);
+			path = Expecta;
+			sourceTree = "<group>";
+		};
+		95C590205EE21C5CD3BFF99A /* Specta */ = {
+			isa = PBXGroup;
+			children = (
+				2FD8DF87D3EC6DFA998A9181 /* LICENSE */,
+				8E9D3343FCF7D57B6420A74A /* SPTCallSite.h */,
+				3CB2420907BE4D365EF2B438 /* SPTCallSite.m */,
+				C21D7A7F54186FA7810261D2 /* SPTCompiledExample.h */,
+				81E2CE688F18C9CC7AD3530D /* SPTCompiledExample.m */,
+				69FD6C26A75D750F85AF3C83 /* SPTExample.h */,
+				9385DE00A1E059EE2340A65C /* SPTExample.m */,
+				12FDF13A0A0EE30137316581 /* SPTExampleGroup.h */,
+				B5B8615FA09117DB62089BCA /* SPTExampleGroup.m */,
+				D047F4B7BCD5C53692B99D22 /* SPTExcludeGlobalBeforeAfterEach.h */,
+				FCD1A727CFA5838CB79B4AA4 /* SPTGlobalBeforeAfterEach.h */,
+				D0A2C32CDF5FC041BB8F256D /* SPTSharedExampleGroups.h */,
+				746B23E0BC4A648E8D2565D3 /* SPTSharedExampleGroups.m */,
+				7F52EB1F1F472C50E518B1F4 /* SPTSpec.h */,
+				3DE132C4036A2A84CB83EED3 /* SPTSpec.m */,
+				D758A414F30BD7870E78705D /* SPTTestSuite.h */,
+				2AD1E91AEA711B160048CC2C /* SPTTestSuite.m */,
+				A0BA834DA93FF119131A6DA5 /* Specta.h */,
+				60999EC00875F17498043C8F /* SpectaDSL.h */,
+				9EAF1DBDF4710BC97ED5D606 /* SpectaDSL.m */,
+				D9D3AB0DD6E1F49E9FC5D473 /* SpectaTypes.h */,
+				8CC106B66BF54F0C7E73DEC9 /* SpectaUtility.h */,
+				055D4B209D41C3DC2267868A /* SpectaUtility.m */,
+				3F70F6A900485138CC63A644 /* XCTest+Private.h */,
+				5285AD13937CDF0FE0D287AA /* XCTestCase+Specta.h */,
+				73204C6391C42DF287F92ECE /* XCTestCase+Specta.m */,
+			);
+			path = Specta;
+			sourceTree = "<group>";
+		};
+		D18A6C2A9884A826626586C4 /* Vendor */ = {
+			isa = PBXGroup;
+			children = (
+				C4A826F9E00D3A2343C62EFC /* Expecta */,
+				95C590205EE21C5CD3BFF99A /* Specta */,
+			);
+			path = Vendor;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -580,7 +764,6 @@
 				2D1E1AAD147E06AD0021D73D /* Frameworks */,
 				2D1E1AAE147E06AD0021D73D /* Resources */,
 				2DC25F9D19FF3F93009591A9 /* Update CFBundleVersion */,
-				2D7146551CCC12A6003B8292 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -598,7 +781,6 @@
 				2DA5B7C219F8BA79007EDE8E /* Sources */,
 				2DA5B7C319F8BA79007EDE8E /* Frameworks */,
 				2DA5B7C419F8BA79007EDE8E /* Resources */,
-				2D7146661CCC16FD003B8292 /* CopyFiles */,
 			);
 			buildRules = (
 			);
@@ -606,6 +788,10 @@
 				2DA5B7CD19F8BA79007EDE8E /* PBXTargetDependency */,
 			);
 			name = SpectacleSpecs;
+			packageProductDependencies = (
+				5DF1CD28430EFB798D14C2D8 /* OCHamcrest */,
+				45B25E94961E9123EA1D6E8F /* OCMockito */,
+			);
 			productName = SpectacleSpecs;
 			productReference = 2DA5B7C619F8BA79007EDE8E /* SpectacleSpecs.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -625,7 +811,7 @@
 				};
 			};
 			buildConfigurationList = 1DBD214C08BA80EA00186707 /* Build configuration list for PBXProject "Spectacle" */;
-			compatibilityVersion = "Xcode 6.3";
+			compatibilityVersion = "Xcode 12.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 1;
 			knownRegions = (
@@ -638,6 +824,10 @@
 				es,
 			);
 			mainGroup = 089C166AFE841209C02AAC07 /* Spectacle */;
+			packageReferences = (
+				CD23D3CE0AF6A9BCD0571DAB /* XCRemoteSwiftPackageReference "OCHamcrest" */,
+				1982512B7C0F4DB129C7652D /* XCRemoteSwiftPackageReference "OCMockito" */,
+			);
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -654,11 +844,9 @@
 			files = (
 				2DC4E3D41AD84E5C0022ABF0 /* Credits.rtf in Resources */,
 				2D8DA04D147E0FA0003BE1D3 /* Defaults.plist in Resources */,
-				2D5CCCE915E96F740009CC43 /* dsa_public.pem in Resources */,
 				2DA23EFC1B7D736100C9E8EF /* Images.xcassets in Resources */,
 				2DC4E3D51AD84E5C0022ABF0 /* InfoPlist.strings in Resources */,
 				2DC4E3D61AD84E5C0022ABF0 /* Localizable.strings in Resources */,
-				2D5565B1181EDB7F00EFB43A /* Security & Privacy System Preferences.scpt in Resources */,
 				2D7752101B83E94C00C022EE /* Spectacle.xib in Resources */,
 				2D7752111B83E95000C022EE /* SpectaclePreferencesWindow.xib in Resources */,
 				2D58CC391C7030B800E3DC74 /* Window Position Calculations in Resources */,
@@ -677,10 +865,12 @@
 /* Begin PBXShellScriptBuildPhase section */
 		2DC25F9D19FF3F93009591A9 /* Update CFBundleVersion */ = {
 			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
 			);
 			name = "Update CFBundleVersion";
 			outputPaths = (
@@ -734,6 +924,50 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EC0E22C806AD756D33115112 /* EXPBlockDefinedMatcher.m in Sources */,
+				90DB3505F3D8A1CE901AF14D /* EXPDoubleTuple.m in Sources */,
+				CAAB65E744E685210D66237C /* EXPExpect.m in Sources */,
+				9797A77E8B2D4C3D19449FE5 /* EXPFloatTuple.m in Sources */,
+				72C403B41CE9D6B7377C281F /* EXPMatcherHelpers.m in Sources */,
+				3DE1DC944C74B84DA466E4BA /* EXPMatchers+beCloseTo.m in Sources */,
+				F398DF56A33B4DC9B22D2531 /* EXPMatchers+beFalsy.m in Sources */,
+				266B7460BFAFE3D48B05954C /* EXPMatchers+beGreaterThan.m in Sources */,
+				D570E0A9DD81AD93F3C832EE /* EXPMatchers+beGreaterThanOrEqualTo.m in Sources */,
+				8F8DA1E64D5F35EC8FE0F123 /* EXPMatchers+beIdenticalTo.m in Sources */,
+				716893E805455BCFF4DEC130 /* EXPMatchers+beInTheRangeOf.m in Sources */,
+				A938679646F0879DC544600C /* EXPMatchers+beInstanceOf.m in Sources */,
+				7E7082A438733DC0AD9FF104 /* EXPMatchers+beKindOf.m in Sources */,
+				337CFCCE0C327AD7F86863F0 /* EXPMatchers+beLessThan.m in Sources */,
+				01B0210E291502D654E99FDA /* EXPMatchers+beLessThanOrEqualTo.m in Sources */,
+				76625D2BA1E0CE3358B76100 /* EXPMatchers+beNil.m in Sources */,
+				570CD515CFD09BA038EFDF96 /* EXPMatchers+beSubclassOf.m in Sources */,
+				B84ED07246F83F9BDFBBA45F /* EXPMatchers+beSupersetOf.m in Sources */,
+				A534CB87A47062F0D447EB2F /* EXPMatchers+beTruthy.m in Sources */,
+				CDF3382C3202036E0F84F8FF /* EXPMatchers+beginWith.m in Sources */,
+				17AE4E190AD3720F9BF2163D /* EXPMatchers+conformTo.m in Sources */,
+				6C2AF0FFA02F80A9B06305DC /* EXPMatchers+contain.m in Sources */,
+				766F667260652EE33E9C12D5 /* EXPMatchers+endWith.m in Sources */,
+				CD92BA020BB4176790B7AF8B /* EXPMatchers+equal.m in Sources */,
+				9D18037D24A48BC64B4C754F /* EXPMatchers+haveCountOf.m in Sources */,
+				01805D492DA7B5401A5F333A /* EXPMatchers+match.m in Sources */,
+				9B11DE56240253D98EDCBC5A /* EXPMatchers+postNotification.m in Sources */,
+				9835470805836B379E6C8856 /* EXPMatchers+raise.m in Sources */,
+				6612939AF1688570A2A06C78 /* EXPMatchers+raiseWithReason.m in Sources */,
+				96B722D64E218C8CE7B463D8 /* EXPMatchers+respondTo.m in Sources */,
+				70E51B116AD46C193C72EDCB /* EXPUnsupportedObject.m in Sources */,
+				2802060EA28C0198166333B0 /* ExpectaObject.m in Sources */,
+				8007955BE5BE1FE9EE06A032 /* ExpectaSupport.m in Sources */,
+				9D6124F034C6396758B63161 /* NSValue+Expecta.m in Sources */,
+				197488F388B00096DB047F7B /* SPTCallSite.m in Sources */,
+				B9BF36FF30C19F182A6B4D6A /* SPTCompiledExample.m in Sources */,
+				42379197C9DA292ED399313B /* SPTExample.m in Sources */,
+				715A6700A77D9D93E268F86D /* SPTExampleGroup.m in Sources */,
+				69406156C2D63EA9C2D6229A /* SPTSharedExampleGroups.m in Sources */,
+				0B5763C02B3401ECD7617208 /* SPTSpec.m in Sources */,
+				A355FD4990F8DA6F402139FE /* SPTTestSuite.m in Sources */,
+				533E3B89EC2DBDBDB729AD62 /* SpectaDSL.m in Sources */,
+				51694D9D2FE8CA1D1A2E643A /* SpectaUtility.m in Sources */,
+				3D0676D4084282CEB6845651 /* XCTestCase+Specta.m in Sources */,
 				2D20F0181CD18ED7003DDA5B /* SpectacleBottomHalfWindowCalculationSpec.m in Sources */,
 				2D20F0191CD18ED7003DDA5B /* SpectacleCenterWindowCalculationSpec.m in Sources */,
 				2D20F01A1CD18ED7003DDA5B /* SpectacleFullscreenWindowCalculationSpec.m in Sources */,
@@ -884,7 +1118,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
 			};
@@ -931,7 +1165,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				SDKROOT = macosx;
 			};
 			name = Release;
@@ -942,13 +1176,9 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = Spectacle;
 				CODE_SIGN_IDENTITY = "-";
 				COMBINE_HIDPI_IMAGES = YES;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/Carthage/Build/Mac",
-				);
 				INFOPLIST_FILE = "Spectacle/Supporting Files/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.divisiblebyzero.Spectacle;
+				PRODUCT_BUNDLE_IDENTIFIER = com.divisiblebyzero.Spectacle.debug;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Debug;
@@ -959,10 +1189,6 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = Spectacle;
 				CODE_SIGN_IDENTITY = "-";
 				COMBINE_HIDPI_IMAGES = YES;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/Carthage/Build/Mac",
-				);
 				INFOPLIST_FILE = "Spectacle/Supporting Files/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.divisiblebyzero.Spectacle;
@@ -978,10 +1204,14 @@
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(DEVELOPER_FRAMEWORKS_DIR)",
 					"$(inherited)",
-					"$(PROJECT_DIR)/Carthage/Build/Mac",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Vendor",
 				);
 				INFOPLIST_FILE = "SpectacleSpecs/Supporting Files/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.divisiblebyzero.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUNDLE_LOADER)";
@@ -996,10 +1226,14 @@
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(DEVELOPER_FRAMEWORKS_DIR)",
 					"$(inherited)",
-					"$(PROJECT_DIR)/Carthage/Build/Mac",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Vendor",
 				);
 				INFOPLIST_FILE = "SpectacleSpecs/Supporting Files/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.divisiblebyzero.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUNDLE_LOADER)";
@@ -1037,6 +1271,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CD23D3CE0AF6A9BCD0571DAB /* XCRemoteSwiftPackageReference "OCHamcrest" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hamcrest/OCHamcrest";
+			requirement = {
+				kind = exactVersion;
+				version = 9.1.1;
+			};
+		};
+		1982512B7C0F4DB129C7652D /* XCRemoteSwiftPackageReference "OCMockito" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/jonreid/OCMockito";
+			requirement = {
+				kind = exactVersion;
+				version = 7.0.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5DF1CD28430EFB798D14C2D8 /* OCHamcrest */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CD23D3CE0AF6A9BCD0571DAB /* XCRemoteSwiftPackageReference "OCHamcrest" */;
+			productName = OCHamcrest;
+		};
+		45B25E94961E9123EA1D6E8F /* OCMockito */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1982512B7C0F4DB129C7652D /* XCRemoteSwiftPackageReference "OCMockito" */;
+			productName = OCMockito;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 089C1669FE841209C02AAC07 /* Project object */;
 }

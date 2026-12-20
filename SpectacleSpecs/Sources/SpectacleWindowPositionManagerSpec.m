@@ -10,6 +10,28 @@
 #import "SpectacleWindowPositionCalculator.h"
 #import "SpectacleWindowPositionManager.h"
 
+// A hand-written stub instead of a mock: on Apple silicon NSInvocation, which OCMockito relies on, corrupts the object
+// argument of a method that takes three rectangles before it.
+@interface SpectacleStubWindowPositionCalculator : SpectacleWindowPositionCalculator
+
+@property (nonatomic, strong) SpectacleWindowPositionCalculationResult *result;
+@property (nonatomic, assign) NSUInteger calculationCount;
+
+@end
+
+@implementation SpectacleStubWindowPositionCalculator
+
+- (SpectacleWindowPositionCalculationResult *)calculateWindowRect:(CGRect)windowRect
+                                       visibleFrameOfSourceScreen:(CGRect)visibleFrameOfSourceScreen
+                                  visibleFrameOfDestinationScreen:(CGRect)visibleFrameOfDestinationScreen
+                                                           action:(SpectacleWindowAction *)action
+{
+  self.calculationCount += 1;
+  return self.result;
+}
+
+@end
+
 SpecBegin(SpectacleWindowPositionManager)
 describe(@"SpectacleWindowPositionManager", ^{
   CGRect frameOfScreen = CGRectMake(0.0f, 0.0f, 1440.0f, 900.0f);
@@ -18,7 +40,7 @@ describe(@"SpectacleWindowPositionManager", ^{
 
   __block NSScreen *mockMainScreen;
   __block SpectacleScreenDetector *mockScreenDetector;
-  __block SpectacleWindowPositionCalculator *mockWindowPositionCalculator;
+  __block SpectacleStubWindowPositionCalculator *stubWindowPositionCalculator;
   __block NSWorkspace *mockSharedWorkspace;
   __block NSRunningApplication *mockFrontmostApplication;
   __block SpectacleWindowPositionManager *windowPositionManager;
@@ -27,7 +49,7 @@ describe(@"SpectacleWindowPositionManager", ^{
   beforeEach(^{
     mockMainScreen = mock([NSScreen class]);
     mockScreenDetector = mock([SpectacleScreenDetector class]);
-    mockWindowPositionCalculator = mock([SpectacleWindowPositionCalculator class]);
+    stubWindowPositionCalculator = [[SpectacleStubWindowPositionCalculator alloc] initWithErrorHandler:^(NSString *message) {}];
     mockSharedWorkspace = mock([NSWorkspace class]);
     mockFrontmostApplication = mock([NSRunningApplication class]);
     mockWindowPositionCalculationResult = mock([SpectacleWindowPositionCalculationResult class]);
@@ -35,25 +57,7 @@ describe(@"SpectacleWindowPositionManager", ^{
     [given([mockMainScreen frame]) willReturnStruct:&frameOfScreen objCType:@encode(NSRect)];
     [given([mockMainScreen visibleFrame]) willReturnStruct:&visibleFrameOfScreen objCType:@encode(NSRect)];
 
-    MKTOngoingStubbing *ongoingWindowPositionCalculatorStubbing =
-      given([mockWindowPositionCalculator calculateWindowRect:CGRectNull
-                                   visibleFrameOfSourceScreen:CGRectNull
-                              visibleFrameOfDestinationScreen:CGRectNull
-                                                       action:kSpectacleWindowActionNone]);
-
-    ongoingWindowPositionCalculatorStubbing = [ongoingWindowPositionCalculatorStubbing withMatcher:anything()
-                                                                                       forArgument:0];
-
-    ongoingWindowPositionCalculatorStubbing = [ongoingWindowPositionCalculatorStubbing withMatcher:anything()
-                                                                                       forArgument:1];
-
-    ongoingWindowPositionCalculatorStubbing = [ongoingWindowPositionCalculatorStubbing withMatcher:anything()
-                                                                                       forArgument:2];
-
-    ongoingWindowPositionCalculatorStubbing = [ongoingWindowPositionCalculatorStubbing withMatcher:anything()
-                                                                                       forArgument:3];
-
-    [ongoingWindowPositionCalculatorStubbing willReturn:mockWindowPositionCalculationResult];
+    stubWindowPositionCalculator.result = mockWindowPositionCalculationResult;
 
     MKTOngoingStubbing *ongoingScreenDetectorStubbing =
       given([mockScreenDetector screenWithAction:kSpectacleWindowActionNone
@@ -75,7 +79,7 @@ describe(@"SpectacleWindowPositionManager", ^{
     [given([mockSharedWorkspace frontmostApplication]) willReturn:mockFrontmostApplication];
 
     windowPositionManager = [[SpectacleWindowPositionManager alloc] initWithScreenDetector:mockScreenDetector
-                                                                  windowPositionCalculator:mockWindowPositionCalculator
+                                                                  windowPositionCalculator:stubWindowPositionCalculator
                                                                            sharedWorkspace:mockSharedWorkspace
                                                                            failureFeedback:^() {}
                                                                                windowMover:nil];
@@ -96,10 +100,7 @@ describe(@"SpectacleWindowPositionManager", ^{
     [verify(mockAccessibilityElemenet) isSheet];
     [verifyCount(mockAccessibilityElemenet, never()) isSystemDialog];
 
-    [verifyCount(mockWindowPositionCalculator, never()) calculateWindowRect:CGRectNull
-                                                 visibleFrameOfSourceScreen:CGRectNull
-                                            visibleFrameOfDestinationScreen:CGRectNull
-                                                                     action:kSpectacleWindowActionNone];
+    expect(stubWindowPositionCalculator.calculationCount).to.equal(0);
   });
 
   it(@"should do nothing if the frontmost window is a system dialog", ^{
@@ -118,10 +119,7 @@ describe(@"SpectacleWindowPositionManager", ^{
     [verify(mockAccessibilityElemenet) isSheet];
     [verify(mockAccessibilityElemenet) isSystemDialog];
 
-    [verifyCount(mockWindowPositionCalculator, never()) calculateWindowRect:CGRectNull
-                                                 visibleFrameOfSourceScreen:CGRectNull
-                                            visibleFrameOfDestinationScreen:CGRectNull
-                                                                     action:kSpectacleWindowActionNone];
+    expect(stubWindowPositionCalculator.calculationCount).to.equal(0);
   });
 
   it(@"should do nothing if the frontmost window rect is unavailable", ^{
@@ -140,10 +138,7 @@ describe(@"SpectacleWindowPositionManager", ^{
     [verify(mockAccessibilityElemenet) isSheet];
     [verify(mockAccessibilityElemenet) isSystemDialog];
 
-    [verifyCount(mockWindowPositionCalculator, never()) calculateWindowRect:CGRectNull
-                                                 visibleFrameOfSourceScreen:CGRectNull
-                                            visibleFrameOfDestinationScreen:CGRectNull
-                                                                     action:kSpectacleWindowActionNone];
+    expect(stubWindowPositionCalculator.calculationCount).to.equal(0);
   });
 
   it(@"should do nothing if screen detection fails", ^{
@@ -168,10 +163,7 @@ describe(@"SpectacleWindowPositionManager", ^{
     [verify(mockAccessibilityElemenet) isSheet];
     [verify(mockAccessibilityElemenet) isSystemDialog];
 
-    [verifyCount(mockWindowPositionCalculator, never()) calculateWindowRect:CGRectNull
-                                                 visibleFrameOfSourceScreen:CGRectNull
-                                            visibleFrameOfDestinationScreen:CGRectNull
-                                                                     action:kSpectacleWindowActionNone];
+    expect(stubWindowPositionCalculator.calculationCount).to.equal(0);
   });
 
   it(@"should do nothing if the window position calculation returns the same results", ^{
@@ -192,6 +184,8 @@ describe(@"SpectacleWindowPositionManager", ^{
                                                action:kSpectacleWindowActionCenter
                                               screens:@[mockMainScreen]
                                            mainScreen:mockMainScreen];
+
+    expect(stubWindowPositionCalculator.calculationCount).to.equal(1);
 
     [(SpectacleWindowPositionCalculationResult *)verify(mockWindowPositionCalculationResult) action];
     [verify(mockWindowPositionCalculationResult) windowRect];

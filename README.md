@@ -1,7 +1,5 @@
 # Spectacle
 
-[![Build Status](https://travis-ci.org/eczarny/spectacle.svg?branch=master)](https://travis-ci.org/eczarny/spectacle)
-
 Easily organize windows without using a mouse.
 
 ## Important Note
@@ -14,7 +12,7 @@ _Spectacle users have recommended [Rectangle](https://github.com/rxhanson/Rectan
 
 ## System requirements
 
-Spectacle [0.8.6][1] is the last version to support Mac OS X 10.7; future releases will only support 10.9 or greater. Folks wishing to stay on 10.7 should download [0.8.6][1]. Those looking for a version of Spectacle that supports 10.6 can still download [0.7][2].
+Spectacle requires macOS 13 or greater. Version 1.2 is the last to support OS X 10.9 through macOS 12, and [0.8.6][1] is the last to support Mac OS X 10.7. Folks wishing to stay on 10.7 should download [0.8.6][1]. Those looking for a version of Spectacle that supports 10.6 can still download [0.7][2].
 
 ## Keyboard Shortcuts
 
@@ -85,15 +83,15 @@ Most applications built with the Cocoa frameworks can be readily manipulated via
 
 ## Building and running
 
-Spectacle uses [Carthage][5]. Before building Spectacle in Xcode run:
-
-    $ carthage bootstrap --platform Mac
-
-Once Carthage builds Spectacle's dependencies open the Xcode project:
+Building Spectacle requires a current version of Xcode. Open the Xcode project:
 
     $ open Spectacle.xcodeproj
 
-After Xcode finishes loading the workspace press &#8984;R to run Spectacle.
+The first time the project is opened Xcode downloads [OCHamcrest][5] and [OCMockito][6], which are only used by the specs. After Xcode finishes loading the project press &#8984;R to run Spectacle, or &#8984;U to run the specs.
+
+Debug builds have their own bundle identifier (`com.divisiblebyzero.Spectacle.debug`) and keep their shortcuts in `~/Library/Application Support/Spectacle Debug`, so they can be used without changing the settings of an installed copy of Spectacle. Quit the installed copy first: both respond to the same keyboard shortcuts. Debug builds must also be granted access to accessibility features separately.
+
+[Specta][7] (2.0.0) and [Expecta][8] (commit `fc2dd8b`) are no longer maintained, so their sources are included in the `Vendor` directory. Specta has two small changes, marked `for Spectacle`, so that current versions of Xcode report failures.
 
 # License
 
@@ -105,4 +103,7 @@ Spectacle should be accompanied by a LICENSE file containing the license relevan
 [2]: https://s3.amazonaws.com/spectacle/downloads/Spectacle+0.7.zip
 [3]: http://support.apple.com/kb/ht1343
 [4]: https://developer.apple.com/library/mac/documentation/Accessibility/Conceptual/AccessibilityMacOSX/OSXAXmodel.html
-[5]: https://github.com/Carthage/Carthage
+[5]: https://github.com/hamcrest/OCHamcrest
+[6]: https://github.com/jonreid/OCMockito
+[7]: https://github.com/specta/specta
+[8]: https://github.com/specta/expecta
